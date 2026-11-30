@@ -1,0 +1,1 @@
+{"bin":{"donut-duel":"index.js"},"description":"Donut Duel: The 1 kg High-Protein Recipe — make.fun bounty entry","engines":{"node":">=22"},"license":"MIT","main":"index.js","name":"entry-donut-duel-1kg-high-protein-20261130","scripts":{"start":"node index.js"},"version":"1.0.0"}
